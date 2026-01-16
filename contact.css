@@ -1,0 +1,87 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(170, 210, 222);
+    min-height: 100vh;
+}
+
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    
+}
+
+
+.contact-box {
+    background: white;
+    padding: 25px;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 6px;
+    margin-top: 10%;
+    height: 500px;
+    border-radius: 30px;
+}
+
+
+.contact-box h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: rgb(78, 114, 123);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+
+
+@media (max-width: 768px) {
+    .contact-box {
+        padding: 20px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .contact-box {
+        padding: 15px;
+    }
+
+    input,
+    textarea,
+    button {
+        font-size: 14px;
+    }
+}

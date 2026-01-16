@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(170, 210, 222);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.head {
+    background-color: rgb(15, 34, 44);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+}
+
+.logo {
+    font-size: 30px;
+    color: #90a1a9;
+}
+
+.location-side {
+    list-style: none;
+    display: flex;
+    gap: 60px;
+}
+
+.location-side a {
+    text-decoration: none;
+    color: white;
+}
+
+.location-side a:hover {
+    color: orange;
+}
+
+
+.first {
+    position: relative;
+}
+
+.first img {
+    width: 100%;
+    height: 70vh;
+    object-fit: cover;
+}
+
+.inner-image {
+    position: absolute;
+    top: 50%;
+    left: 55%;
+    transform: translateY(-50%);
+    width: 40%;
+}
+
+.inner-image h1 {
+    font-size: 48px;
+    color: hwb(180 12% 54%);
+    margin-bottom: 20px;
+}
+
+.button-1 {
+    background-color: rgb(35, 56, 83);
+    color: white;
+    width: 150px;
+    height: 50px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.button-1:hover {
+    background-color: rgb(78, 114, 123);
+}
+
+
+.second-main {
+    background-color: rgb(78, 114, 123);
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 80px 40px;
+}
+
+.images {
+    width: 30%;
+}
+
+.image-box img {
+    width: 100%;
+    height: 250px;
+    border-radius: 20px;
+}
+
+.text {
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.text h3 {
+    color: chocolate;
+}
+
+.text h2,
+.text p {
+    color: rgb(209, 134, 80);
+}
+
+
+@media (max-width: 1024px) {
+
+    .location-side {
+        gap: 30px;
+    }
+
+    .inner-image {
+        left: 45%;
+        width: 50%;
+    }
+
+    .second-main {
+        flex-wrap: wrap;
+    }
+
+    .images {
+        width: 45%;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .location-side {
+        display: none;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .inner-image {
+        position: static;
+        transform: none;
+        width: 100%;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .inner-image h1 {
+        font-size: 24px;
+    }
+
+    .second-main {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .images {
+        width: 100%;
+    }
+
+    .text {
+        margin-left: 0;
+        text-align: center;
+    }
+}
